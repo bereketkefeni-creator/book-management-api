@@ -1,0 +1,13 @@
+{
+  "name": "book-management-api",
+  "version": "1.0.0",
+  "description": "Week 3 Book Management API",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}

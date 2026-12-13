@@ -1,0 +1,22 @@
+[
+    {
+        "id": 1,
+        "title": "Atomic Habits",
+        "author": "James clear",
+        "genre": "Self Help"
+    },
+
+    {
+        "id": 2,
+        "title": "Deep work",
+        "author": "cal Newport",
+        "genre": "productivity"
+    },
+
+    {
+        "id": 3,
+        "title": "Things Fall Apart",
+        "author": "Chinua Achebe",
+        "genre": "Fiction"
+    }
+]
